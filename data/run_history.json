@@ -1,16 +1,5 @@
 [
   {
-    "completed_at": "2026-12-08T17:01:42.501277+00:00",
-    "batch": 2,
-    "searches_run": 46,
-    "discovery_candidates": 3,
-    "extraction_attempts": 3,
-    "accepted_before_dedup": 3,
-    "articles_added": 3,
-    "total_articles": 1786,
-    "next_batch": 3
-  },
-  {
     "completed_at": "2026-12-09T02:30:00.330102+00:00",
     "batch": 3,
     "searches_run": 45,
@@ -53,5 +42,16 @@
     "articles_added": 2,
     "total_articles": 1789,
     "next_batch": 1
+  },
+  {
+    "completed_at": "2026-12-11T11:13:23.432695+00:00",
+    "batch": 1,
+    "searches_run": 46,
+    "discovery_candidates": 1,
+    "extraction_attempts": 1,
+    "accepted_before_dedup": 0,
+    "articles_added": 0,
+    "total_articles": 1789,
+    "next_batch": 2
   }
 ]
